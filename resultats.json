@@ -1,0 +1,12 @@
+{
+  "CNN_Simple": {
+    "accuracy": 99.77
+  },
+  "MobileNetV2": {
+    "accuracy": 99.77
+  },
+  "ResNet50": {
+    "accuracy": 97.48
+  },
+  "meilleur_modele": "CNN Simple"
+}
