@@ -5,6 +5,7 @@ Rock Paper Scissors - Classification par Deep Learning
 TP Reconnaissance de Formes
 Dataset : Rock Paper Scissors (TensorFlow Datasets)
 3 classes : Rock, Paper, Scissors
+auteur : ARIOUI Mohamed Achraf Ouassim
 =============================================================
 """
 

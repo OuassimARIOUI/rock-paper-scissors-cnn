@@ -6,3 +6,4 @@ models/
 *.keras
 .DS_Store
 data/
+*.zip
